@@ -1,0 +1,37 @@
+self-test passed, seed values 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 24 25 27
+sweep seconds=720
+exact window=40 target=32 nodes=49 result=excluded
+exact window=40 target=31 nodes=150 result=excluded
+exact window=40 target=30 nodes=349 result=excluded
+exact window=48 target=32 nodes=1580 result=excluded
+exact window=40 target=29 nodes=771 result=excluded
+exact window=48 target=31 nodes=3149 result=excluded
+exact window=40 target=28 nodes=1885 result=excluded
+exact window=56 target=32 nodes=17247 result=excluded
+exact window=48 target=30 nodes=6552 result=excluded
+exact window=40 target=27 nodes=5211 result=excluded
+exact window=48 target=29 nodes=14192 result=excluded
+exact window=56 target=31 nodes=30795 result=excluded
+exact window=40 target=26 nodes=14725 result=excluded
+exact window=64 target=32 nodes=102159 result=excluded
+exact window=48 target=28 nodes=31636 result=excluded
+exact window=56 target=30 nodes=56805 result=excluded
+exact window=40 target=25 nodes=41163 result=excluded
+exact window=64 target=31 nodes=170504 result=excluded
+exact window=48 target=27 nodes=73484 result=excluded
+exact window=56 target=29 nodes=110048 result=excluded
+exact window=64 target=30 nodes=293109 result=excluded
+exact window=48 target=26 nodes=172850 result=excluded
+exact window=56 target=28 nodes=221048 result=excluded
+exact window=64 target=29 nodes=525731 result=excluded
+exact window=56 target=27 nodes=455944 result=excluded
+exact window=48 target=25 nodes=411150 result=excluded
+exact window=64 target=28 nodes=964088 result=excluded
+exact window=56 target=26 nodes=943202 result=excluded
+heuristic window=56 seed=963056 iterations=804265 best=24
+heuristic window=64 seed=963064 iterations=977140 best=24
+heuristic window=40 seed=963040 iterations=408874 best=24
+exact window=64 target=27 nodes=843265 result=interrupted
+heuristic window=48 seed=963048 iterations=608194 best=24
+exact window=56 target=25 nodes=247809 result=interrupted
+finished elapsed=720.081s best=24 counterexample=no

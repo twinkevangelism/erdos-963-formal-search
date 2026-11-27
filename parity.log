@@ -1,0 +1,8 @@
+even target=15 nodes=3395 result=excluded
+even target=14 nodes=6536 result=excluded
+odd target=18 nodes=4140 result=excluded
+odd target=17 nodes=9305 result=excluded
+odd target=16 nodes=21975 result=excluded
+odd target=15 nodes=55104 result=excluded
+odd target=14 nodes=136037 result=witness values 1 3 5 7 9 11 13 15 17 19 21 23 27 29
+mixed_parity_upper=27 even_upper=13 odd_upper=14
